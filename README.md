@@ -1,26 +1,34 @@
 <div align="center">
-  <h1>Sujoy Bag</h1>
-  <p><b>Small Coder || 15+ || Basic Python & HTML</b></p>
+  <h1>
+    <b>Sujoy Bag</b>
+  </h1>
+  <p><b>Small Coder || 15+ || Basic Python &amp; HTML</b></p>
   <p><i>"Learning to code step by step — building my foundation in Python and HTML."</i></p>
+  <p>
+    <img src="https://img.shields.io/badge/Handle-ninja--pi-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Handle" />
+    <img src="https://img.shields.io/badge/Location-Kolkata-1F6FEB?style=for-the-badge" alt="Location" />
+    <img src="https://img.shields.io/badge/Age-15%2B-2EA043?style=for-the-badge" alt="Age" />
+  </p>
 </div>
 
 <hr />
 
 <h3>👋 Short Intro</h3>
-<p>
-  Hi, I'm <b>Sujoy Bag</b> (<b>@ninja-pi</b>) from <b>Kolkata</b> — a 15+ small coder who knows <b>Basic Python</b> and <b>Basic HTML</b>, and is currently learning <b>Advanced Python</b>.
-</p>
 
-<h3>⚡About Me</h3>
+> [!NOTE]
+> Hi, I'm **Sujoy Bag** (**@ninja-pi**) from **Kolkata** — a 15+ small coder who knows **Basic Python** and **Basic HTML**, and is currently learning **Advanced Python**.
+
+<h3>⚡ About Me </h3>
+
 <pre>
 name:     Sujoy Bag
 handle:   ninja-pi
 location: Kolkata
 age:      15+
 role:     Small Coder
-know:     Basic Python · Basic HTML
+know:     Basic Python • Basic HTML
 learning: Advanced Python
-goals:    C · C# · AI · Data Science
+goals:    C • C# • AI • Data Science
 </pre>
 
 <h3>📖 Long Intro</h3>
@@ -43,33 +51,37 @@ goals:    C · C# · AI · Data Science
 
 <p><b>Languages I Know</b></p>
 <p>
-  <code>Python (Basic)</code>
-  <code>HTML (Basic)</code>
+  <img src="https://img.shields.io/badge/Python-Basic-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python Basic" />
+  <img src="https://img.shields.io/badge/HTML-Basic-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML Basic" />
 </p>
 
 <p><b>Currently Learning</b></p>
 <p>
-  <code>Advanced Python</code>
+  <img src="https://img.shields.io/badge/Python-Advanced-1F6FEB?style=flat-square&logo=python&logoColor=white" alt="Advanced Python" />
 </p>
 
 <p><b>Future Goals</b></p>
 <p>
-  <code>C</code>
-  <code>C#</code>
-  <code>AI</code>
-  <code>Data Science</code>
+  <img src="https://img.shields.io/badge/C-Goal-A8B9CC?style=flat-square" alt="C" />
+  
+  <img src="https://img.shields.io/badge/C%23-Goal-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/AI-Goal-8A2BE2?style=flat-square" alt="AI" />
+  <img src="https://img.shields.io/badge/Data%20Science-Goal-0E8A16?style=flat-square" alt="Data Science" />
 </p>
 
 <p><b>Tools</b></p>
 <p>
-  <code>AI platform</code>
-  <code>Notepad</code>
-  <code>GitHub</code>
+  <img src="https://img.shields.io/badge/AI%20Platform-Tool-6E40C9?style=flat-square" alt="AI Platform" />
+  <img src="https://img.shields.io/badge/Notepad-Tool-4B5563?style=flat-square" alt="Notepad" />
+  <img src="https://img.shields.io/badge/GitHub-Tool-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
 <hr />
 
-<h3>💻 Highlighted project:) </h3>
+<h3>💻 Highlighted project :)</h3>
+
+> [!IMPORTANT]
+> **Coming Soon:** I am working on uploading my local projects here on GitHub!
 
 <table width="100%">
   <tr>
