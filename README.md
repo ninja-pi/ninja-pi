@@ -21,14 +21,14 @@
 <h3>⚡ About Me </h3>
 
 <pre>
-name:     Sujoy Bag
-handle:   ninja-pi
-location: Kolkata
-age:      15+
-role:     Small Coder
-know:     Basic Python • Basic HTML
-learning: Advanced Python
-goals:    C • C# • AI • Data Science
+**Name:**     Sujoy Bag
+**Handle:**   ninja-pi
+**Location:** Kolkata
+**Age:**      15+
+**Role:**     Small Coder
+**Know:**     Basic Python • Basic HTML
+**Learning:** Advanced Python
+**Goals:**    C • C# • AI • Data Science
 </pre>
 
 <h3>📖 Long Intro</h3>
